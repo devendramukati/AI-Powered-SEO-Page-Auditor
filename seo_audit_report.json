@@ -1,0 +1,146 @@
+{
+  "url": "https://www.milestoneinternet.com/",
+  "page_details": {
+    "title": "AI-native Digital Experience Platform | Milestone Inc",
+    "meta_description": "Milestone Inc. offers the fastest & only SEO-friendly CMS, advanced schema markup, local, reviews & FAQs to help businesses have digital experience across industries",
+    "h1_tags": [
+      "AI-nativeDigitalExperiencePlatformthat drives growth"
+    ],
+    "h2_tags": [
+      "Products",
+      "Solutions",
+      "Industries",
+      "Customer Stories",
+      "Resources",
+      "Company",
+      "Learn More About Milestone Solutions",
+      "GEOIntelligencePlatform",
+      "GEO-first CMS",
+      "AI ContentStudio",
+      "AI AgentPlatform",
+      "SchemaManager",
+      "LocalListings",
+      "Industries We Serve",
+      "How AI is Changing the Customer Journey",
+      "OurStories",
+      "Why Work withMilestone?",
+      "Awards and Recognition",
+      "Learn with Us& Stay Connected​",
+      "Milestone Inc. & Clients Wins 2025 HSMAI Adrian Awards for Digital Innovation and Marketing Excellence",
+      "Milestone Wins Six WebAwards, Including Outstanding Website Developer at the 2025 WebAwards"
+    ],
+    "canonical_url": "https://www.milestoneinternet.com",
+    "num_images": 102,
+    "images_missing_alt": 4,
+    "word_count": 2774
+  },
+  "seo_checks": {
+    "title_check": {
+      "status": "pass",
+      "message": "Title present and within recommended length."
+    },
+    "meta_description_check": {
+      "status": "warning",
+      "message": "Meta description length is 165 characters; recommended range is 120-160."
+    },
+    "h1_check": {
+      "status": "pass",
+      "message": "Exactly one H1 tag found."
+    },
+    "alt_text_check": {
+      "status": "fail",
+      "missing_count": 4,
+      "total_images": 102,
+      "message": "4 of 102 images are missing ALT text."
+    },
+    "word_count_check": {
+      "status": "pass",
+      "word_count": 2774,
+      "message": "Word count meets the recommended minimum."
+    }
+  },
+  "pagespeed": {
+    "mobile": {
+      "performance_score": 41.0,
+      "lcp": {
+        "display_value": "15.5 s",
+        "numeric_value": 15454.008734703038
+      },
+      "fcp": {
+        "display_value": "4.2 s",
+        "numeric_value": 4225.502322946538
+      },
+      "cls": {
+        "display_value": "0.057",
+        "numeric_value": 0.056576
+      },
+      "speed_index": {
+        "display_value": "8.1 s",
+        "numeric_value": 8137.895935500894
+      },
+      "tbt": {
+        "display_value": "730 ms",
+        "numeric_value": 725
+      },
+      "inp": {
+        "percentile": 189,
+        "category": "FAST"
+      }
+    },
+    "desktop": {
+      "performance_score": 45.0,
+      "lcp": {
+        "display_value": "1.9 s",
+        "numeric_value": 1864.6399621042394
+      },
+      "fcp": {
+        "display_value": "0.9 s",
+        "numeric_value": 865.0293884351115
+      },
+      "cls": {
+        "display_value": "0.285",
+        "numeric_value": 0.285386
+      },
+      "speed_index": {
+        "display_value": "1.7 s",
+        "numeric_value": 1664.6175195288456
+      },
+      "tbt": {
+        "display_value": "1,290 ms",
+        "numeric_value": 1286.0000000000005
+      },
+      "inp": {
+        "percentile": 129,
+        "category": "FAST"
+      }
+    }
+  },
+  "ai_analysis": {
+    "technical_seo_findings": [
+      "Canonical tag is present and correctly set.",
+      "4 out of 102 images are missing ALT text."
+    ],
+    "content_seo_findings": [
+      "Title is optimized and within recommended length.",
+      "Meta description is too long (165 characters); should be between 120-160 characters.",
+      "H1 tag is present and correctly used.",
+      "Word count is sufficient (2774 words)."
+    ],
+    "core_web_vitals_findings": [
+      "Mobile performance score is low (41.0).",
+      "Mobile LCP is very high (15.5 seconds).",
+      "Mobile FCP is also high (4.2 seconds).",
+      "Desktop performance score is low (45.0).",
+      "Desktop LCP is acceptable (1.9 seconds), but still needs improvement.",
+      "Desktop CLS is high (0.285), indicating layout shifts."
+    ],
+    "recommended_improvements": [
+      "Optimize mobile performance to improve LCP and FCP.",
+      "Reduce desktop CLS to enhance user experience.",
+      "Revise meta description to fit within the recommended length.",
+      "Add ALT text for images missing it."
+    ],
+    "suggested_meta_description": "Discover Milestone Inc.'s AI-native digital experience platform that enhances SEO and customer engagement across industries.",
+    "suggested_page_title": "Milestone Inc: AI-native Digital Experience Platform"
+  }
+}
