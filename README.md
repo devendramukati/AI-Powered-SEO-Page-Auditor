@@ -1,7 +1,8 @@
 # AI-Powered SEO Page Auditor
 
-A Python CLI tool that analyzes a webpage and generates a structured SEO audit report using
+A Python tool that analyzes a webpage and generates a structured SEO audit report using
 on-page scraping, Google PageSpeed Insights (Core Web Vitals), and GenAI (OpenAI) analysis.
+Available both as a CLI (`main.py`) and as a Streamlit web app (`streamlit_app.py`).
 
 ## What it does
 
@@ -49,7 +50,7 @@ OPENAI_API_KEY=your_openai_api_key_here
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-## Usage
+## Usage (CLI)
 
 ```bash
 python main.py https://www.milestoneinternet.com/
@@ -57,6 +58,37 @@ python main.py https://www.milestoneinternet.com/
 
 The tool prints progress as it works through each stage, then writes the final report to
 `seo_audit_report.json` in the project root.
+
+## Streamlit App
+
+A browser-based UI for the same pipeline — enter a URL, paste your API keys in the sidebar, and
+get results rendered live plus a JSON download, without touching the terminal.
+
+### Run locally
+
+```bash
+streamlit run streamlit_app.py
+```
+
+This opens the app in your browser. Paste your PageSpeed and OpenAI API keys into the sidebar
+(they're used only for that session — never written to disk or logged), enter a homepage URL,
+and click **Run Audit**.
+
+### Deploy for free — Streamlit Community Cloud
+
+> **Why not Vercel?** Vercel is a serverless platform: functions run briefly and terminate (10s
+> limit on the free tier) and there's no support for the persistent, WebSocket-backed server
+> process Streamlit needs to stay connected to each user's session. This is a platform
+> limitation, not a config issue, so Vercel isn't a viable host for this app. Streamlit
+> Community Cloud is purpose-built for exactly this and is free.
+
+1. Push this repo to GitHub (already done for this project).
+2. Go to [share.streamlit.io](https://share.streamlit.io) and sign in with GitHub.
+3. Click **New app**, select the `AI-Powered-SEO-Page-Auditor` repo, branch `main`, and set the
+   main file path to `streamlit_app.py`.
+4. Click **Deploy**. No platform secrets are needed — each visitor enters their own API keys in
+   the sidebar at runtime.
+5. Share the resulting `*.streamlit.app` URL.
 
 ## Output structure
 

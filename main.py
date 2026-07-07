@@ -15,12 +15,7 @@ from seo_checks import run_seo_checks
 from pagespeed import fetch_pagespeed_both
 from ai_analysis import generate_ai_analysis
 from report import build_report, save_report
-
-
-def normalize_url(url: str) -> str:
-    if not url.startswith(("http://", "https://")):
-        url = "https://" + url
-    return url
+from utils import normalize_url
 
 
 def main() -> int:
